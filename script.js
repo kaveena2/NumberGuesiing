@@ -13,3 +13,14 @@ function checkGuess() {
     }
     attempts++;
     document.getElementById("attemptCount").textContent = attempts;
+
+    if (userGuess === randomNumber) {
+        message.textContent = "🎉 Congratulations! You Won!";
+    } else if (userGuess < randomNumber) {
+        message.textContent = "📉 Too Low! Try Again.";
+    } else {
+        message.textContent = "📈 Too High! Try Again.";
+    }
+    input.value = "";
+}
+
