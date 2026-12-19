@@ -24,3 +24,16 @@ function checkGuess() {
     input.value = "";
 }
 
+function resetGame
+() {
+    randomNumber = Math.floor(Math.random() * 100) + 1
+;
+    attempts = 0
+;
+    document.getElementById("attemptCount").textContent = 0
+;
+    document.getElementById("message").textContent = "Good luck! 😊"
+;
+    document.getElementById("guessInput").value = ""
+;
+}
