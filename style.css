@@ -17,3 +17,8 @@ body {
     max-width: 450px;
     text-align: center;
 }
+.game-container h1 {
+    color: #30264A;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
