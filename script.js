@@ -1,1 +1,2 @@
-let tasks = JSON.parse(localStorage.getItem("myTasks")) || [];
+let randomNumber = Math.floor(Math.random() * 100) + 1;
+
