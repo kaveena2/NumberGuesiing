@@ -50,3 +50,24 @@ body {
     text-align: center;
     margin-bottom: 15px;
 }
+
+.game-box input:focus {
+    border-color: #7957C8;
+}
+
+/* Buttons */
+.game-box button {
+    width: 100%;
+    padding: 14px;
+    background: #7957C8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.game-box button:hover {
+    background: #6B4EB5;
+}
