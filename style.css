@@ -34,3 +34,8 @@ body {
     border-radius: 18px;
     box-shadow: 0 5px 20px rgba(48, 38, 74, 0.08);
 }
+.game-box h2 {
+    color: #30264A;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
