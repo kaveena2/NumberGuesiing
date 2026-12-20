@@ -69,5 +69,42 @@ body {
     transition: 0.3s;
 }
 .game-box button:hover {
-    background: #6B4EB5;
+    background: #f00924;
+}
+
+#message {
+    margin-top: 25px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #7957C8;
+    min-height: 22px;
+}
+
+/* Attempts */
+.attempts {
+    color: #796F91;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+/* Play Again Button */
+.game-box .reset-btn {
+    margin-top: 22px;
+    background: #27A77B;
+}
+
+.game-box .reset-btn:hover {
+    background: #18885F;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+
+    .game-container h1 {
+        font-size: 24px;
+    }
+
+    .game-box {
+        padding: 25px 18px;
+    }
 }
