@@ -39,3 +39,14 @@ body {
     font-size: 21px;
     margin-bottom: 20px;
 }
+
+.game-box input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #E2D7FA;
+    border-radius: 10px;
+    outline: none;
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 15px;
+}
